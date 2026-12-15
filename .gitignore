@@ -5,3 +5,8 @@
 *.ai
 *.mp4
 .DS_Store
+*.png
+*.jpg
+*.jpeg
+*.webp
+generated_images/
