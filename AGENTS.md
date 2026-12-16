@@ -13,6 +13,7 @@ Kites After Rain is a non-devotional music artist (Hindi, English, Hinglish, amb
 ## Rules
 - **Production framework (strict): read `notes/FRAMEWORK.md` before any image, video, edit, Reel, Suno or mastering task, and follow it as written.**
 - Accounts: Mozart, Suno, DistroKid on info.harivacha (second artist slot); kitesafterrain@gmail only for the artist's own channels. Never print secrets.
+- GitHub: this project pushes only to `kitesafterrain-ops/reels` as the `kitesafterrain-ops` account (repo-local credential config, not the global `gh` login). Never push Harivacha, Venetian Hue or other projects here, and never add their accounts as collaborators.
 - Masters: −14 LUFS, true peak ≤ −1 dBTP, 24-bit (check with Harivacha's `audition-master` skill script).
 - Say "coming soon" until a release date is scheduled.
 - Images: no text baked in by AI; add quotes in Canva/Photoshop.
